@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8SbAi0UD5sc=",
+  "success": true,
+  "projectFilePath": "/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/api.csproj",
+  "expectedPackageFiles": [
+    "/Users/fridtjofnagel/.nuget/packages/microsoft.aspnetcore.openapi/10.0.12/microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "/Users/fridtjofnagel/.nuget/packages/microsoft.openapi/2.12.0/microsoft.openapi.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
