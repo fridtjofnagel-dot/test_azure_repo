@@ -4,12 +4,13 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
+const API_URL = import.meta.env.VITE_API_URL ?? ''
+
 async function getMessage(): Promise<string> {
-  const res = await fetch('/message')
+  const res = await fetch(`${API_URL}/message`)
   if (!res.ok) throw new Error(`Request failed: ${res.status}`)
   return res.text()
 }
-
 function App() {
   const [count, setCount] = useState(0)
   const [message, setMessage] = useState<string>('')
