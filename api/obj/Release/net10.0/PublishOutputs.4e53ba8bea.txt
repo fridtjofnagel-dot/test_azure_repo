@@ -1,0 +1,9 @@
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/api
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/appsettings.Development.json
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/appsettings.json
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/api.dll
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/api.deps.json
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/api.runtimeconfig.json
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/api.pdb
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/Microsoft.AspNetCore.OpenApi.dll
+/Users/fridtjofnagel/Library/CloudStorage/OneDrive-Personal/Privat/WBS_Dateien/Azure Certificate/test_app_azure/api/publish/Microsoft.OpenApi.dll

@@ -1,11 +1,24 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
+async function getMessage(): Promise<string> {
+  const res = await fetch('/message')
+  if (!res.ok) throw new Error(`Request failed: ${res.status}`)
+  return res.text()
+}
+
 function App() {
   const [count, setCount] = useState(0)
+  const [message, setMessage] = useState<string>('')
+
+  useEffect(() => {
+    getMessage()
+      .then(setMessage)
+      .catch((err) => setMessage(`Error: ${err.message}`))
+  }, [])
 
   return (
     <>
@@ -115,6 +128,9 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+      <section id="footer">
+        <p>{message || 'Loading…'}</p>
+      </section>
     </>
   )
 }
